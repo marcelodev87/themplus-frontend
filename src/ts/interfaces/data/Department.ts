@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 export interface DataDepartment {
   name: string;
   parent: string | null;
